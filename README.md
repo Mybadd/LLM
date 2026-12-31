@@ -4,6 +4,7 @@ Second it includes scraping documents from a website and parsing in JSON format
 using bs4
 Third is documenting that scraped data and dividing according to FAQ Sections that created an database
 Minsearch is used to search through indexing 
+Prompt Building which has instruction which is constant and user requests
 
 
 
