@@ -10,6 +10,7 @@ After building and sending it to LLM
 response.output_text 'This will give relevent answer'
 response.usage 'This will givce the token usage and other params'
 This will complete the RAG pipeline
-
+RAG helper is made and encapsulated all the methods used for RAG in an class
+This cleans code and makes it modular 
 
 
